@@ -2,7 +2,9 @@
 
 Set di slide di supporto alla sessione di formazione prevista dal percorso (vedi `05-registro-e-attestato-formazione.md`), costruito con il design system del cliente ("Essenziale").
 
-**Link al deck**: https://claude.ai/artifact/BNoqPWZEPDFH44XQVvYZPk
+**File PowerPoint per Demo S.r.l.**: `07-slide-alfabetizzazione-formazione.pptx` (in questa cartella), già personalizzato con azienda, data della formazione (10/12/2026) e referente. Restano da compilare `[Nome formatore]` e `[Contatto del formatore]`.
+
+**Deck online (originale generico)**: https://claude.ai/artifact/BNoqPWZEPDFH44XQVvYZPk
 
 > Il link è privato: va condiviso dal menu "Share" della pagina prima di usarlo con altri (es. inviarlo al formatore o al cliente). Da lì si può anche esportare in PDF o PowerPoint per presentarlo offline.
 

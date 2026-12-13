@@ -32,7 +32,7 @@ Copia dei modelli di `consulenza-normativa-ai/modelli/`, personalizzata per un c
 | 23/11/2026 | Checklist pratiche vietate e rischio | `02-checklist-pratiche-vietate-e-rischio` |
 | 30/11/2026 | Approvazione policy e firma nomina referente | `03-policy-uso-ai-aziendale`, `04-nomina-referente-ai` |
 | 01/12/2026 | Entrata in vigore policy e decorrenza nomina | |
-| 10/12/2026 | Sessione di formazione | `05-registro-e-attestato-formazione`, `07-slide-alfabetizzazione-formazione.md` |
+| 10/12/2026 | Sessione di formazione | `05-registro-e-attestato-formazione`, `07-slide-alfabetizzazione-formazione.pptx` |
 | 18/12/2026 | Consegna report finale | `06-report-finale-adeguamento` |
 | 01/12/2027 | Revisione annuale della policy | |
 
